@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Scrollable List</string>
+    <string name="image">Image %1$d</string>
+    <string name="photo1">Seattle from the ferry</string>
+    <string name="photo2">Space Needle, Seattle, and Mt. Rainier</string>
+    <string name="photo3">Meadow</string>
+    <string name="photo4">Seattle waterfront</string>
+    <string name="photo5">Washington Park Arboretum</string>
+    <string name="photo6">Winding highway through Cascade Mountains</string>
+    <string name="photo7">Cabins reflected on a lake</string>
+    <string name="photo8">Cascade Mountains at sunset</string>
+    <string name="photo9">Washington State Capitol building</string>
+    <string name="photo10">Pike Place Market</string>
+</resources>
